@@ -10,7 +10,7 @@ app.get('/news',  (req, res)=> {
   res.send({status: 1, message: "News Page api"});
 });
 app.get('/about',  (req, res)=> {
-  res.send({status: 1, message:"Hello from About Page"});
+  res.send({status: 1, message:"Hello from About Pageeee"});
 });
 
 
